@@ -1,1 +1,1 @@
-Welcome to the cache wiki!
+* [Benchmark](https://github.com/goburrow/cache/wiki/Benchmark)
